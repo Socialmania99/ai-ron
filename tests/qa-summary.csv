@@ -1,0 +1,121 @@
+ID,Tool,Dashboard sample,Export files,Release
+1,YouTube transcript,Pass,,v1.0.0
+2,YouTube summary,Pass,,v1.0.0
+3,Writing signals,Pass,,v1.0.0
+4,Natural rewrite,Pass,,v1.0.0
+5,Audio to text,Pass,transcript.txt,v1.0.0
+6,Video to text,Pass,transcript.txt,v1.0.0
+7,Voice notes,Pass,transcript.txt,v1.0.0
+8,YouTube to text,Pass,,v1.0.0
+9,Image to text,Pass,,v1.0.0
+10,Math solver,Pass,,v1.0.0
+11,Homework coach,Pass,,v1.0.0
+12,Chat with PDF,Pass,,v1.0.0
+13,PDF translator,Pass,"translation.txt, translation.pdf",v1.0.0
+14,Presentation maker,Pass,presentation.pptx,v1.0.0
+15,Outline to PPTX,Pass,presentation.pptx,v1.0.0
+16,Ask AiRon,Pass,,v1.0.0
+17,Phrase patterns,Pass,,v1.0.0
+18,Photo equation,Pass,,v1.0.0
+19,Equation balancer,Pass,,v1.0.0
+20,Physics calculator,Pass,,v1.0.0
+21,Subtitle exporter,Pass,subtitles.srt,v1.0.0
+22,Transcript exporter,Pass,transcript.txt,v1.0.0
+23,Text to speech,Pass,audio.wav,v1.0.0
+24,Voice generator,Pass,audio.wav,v1.0.0
+25,Podcast studio,Pass,audio.wav,v1.0.0
+26,PDF summary,Pass,,v1.0.0
+27,Image summary,Pass,,v1.0.0
+28,Video summary,Pass,transcript.txt,v1.0.0
+29,Slide summary,Pass,,v1.0.0
+30,Book summary,Pass,,v1.0.0
+31,Audio summary,Pass,transcript.txt,v1.0.0
+32,PDF to Markdown,Pass,document.md,v1.0.0
+33,PDF to PNG,Pass,pages.zip,v1.0.0
+34,PDF to Excel,Pass,rows.xlsx,v1.0.0
+35,Word to PDF,Pass,document.pdf,v1.0.0
+36,Images to PDF,Pass,images.pdf,v1.0.0
+37,Excel to PDF,Pass,workbook.pdf,v1.0.0
+38,Reasoning assistant,Pass,,v1.0.0
+39,Code reviewer,Pass,,v1.0.0
+40,Decision helper,Pass,,v1.0.0
+41,Quick answers,Pass,,v1.0.0
+42,Idea generator,Pass,,v1.0.0
+43,Research planner,Pass,,v1.0.0
+44,Copy editor,Pass,,v1.0.0
+45,Mind map,Pass,diagram.png,v1.0.0
+46,Flashcards,Pass,,v1.0.0
+47,Flowchart,Pass,diagram.png,v1.0.0
+48,System diagram,Pass,diagram.png,v1.0.0
+49,Story writer,Pass,draft.pdf,v1.0.0
+50,Music studio,Pass,audio.wav,v1.0.0
+51,Verse writer,Pass,,v1.0.0
+52,Study notes,Pass,,v1.0.0
+53,Answer builder,Pass,,v1.0.0
+54,Question bank,Pass,,v1.0.0
+55,Practice quiz,Pass,,v1.0.0
+56,Worksheet maker,Pass,worksheet.pdf,v1.0.0
+57,Photo calculator,Pass,,v1.0.0
+58,Graphing calculator,Pass,plot.png,v1.0.0
+59,Image signals,Pass,,v1.0.0
+60,Studio slides,Pass,presentation.pptx,v1.0.0
+61,Creative director,Pass,,v1.0.0
+62,Magic eraser,Pass,airon.png,v1.0.0
+63,Image sharpener,Pass,airon.png,v1.0.0
+64,Reduce blur,Pass,airon.png,v1.0.0
+65,HD converter,Pass,airon.png,v1.0.0
+66,Generative art,Pass,design-1.png,v1.0.0
+67,Cartoon filter,Pass,airon.png,v1.0.0
+68,Code generator,Pass,,v1.0.0
+69,Email writer,Pass,,v1.0.0
+70,Blog writer,Pass,draft.pdf,v1.0.0
+71,Paper draft,Pass,draft.docx,v1.0.0
+72,Citation maker,Pass,,v1.0.0
+73,Essay feedback,Pass,,v1.0.0
+74,Math animation,Pass,solution.gif,v1.0.0
+75,Audio translator,Pass,,v1.0.0
+76,Listen to PDF,Pass,audio.wav,v1.0.0
+77,Voice analysis,Pass,,v1.0.0
+78,Voice designer,Pass,audio.wav,v1.0.0
+79,Resume builder,Pass,resume.pdf,v1.0.0
+80,Photo editor,Pass,airon.png,v1.0.0
+81,Background remover,Pass,airon.png,v1.0.0
+82,Image translator,Pass,,v1.0.0
+83,Clothing recolor,Pass,airon.png,v1.0.0
+84,Sticker maker,Pass,airon.png,v1.0.0
+85,Text eraser,Pass,airon.png,v1.0.0
+86,Teeth whitening,Pass,airon.png,v1.0.0
+87,Object remover,Pass,airon.png,v1.0.0
+88,Headshot crop,Pass,airon.png,v1.0.0
+89,ID photo sheet,Pass,airon.png,v1.0.0
+90,Image upscaler,Pass,airon.png,v1.0.0
+91,Photo restoration,Pass,airon.png,v1.0.0
+92,Extend image,Pass,airon.png,v1.0.0
+93,Background changer,Pass,airon.png,v1.0.0
+94,Style studio,Pass,airon.png,v1.0.0
+95,Critique partner,Pass,,v1.0.0
+96,Landscape variations,Pass,"design-1.png, design-2.png, design-3.png, design-4.png",v1.0.0
+97,Profile photo,Pass,airon.png,v1.0.0
+98,Typography poster,Pass,design-1.png,v1.0.0
+99,Pencil sketch,Pass,airon.png,v1.0.0
+100,4K wallpaper,Pass,design-1.png,v1.0.0
+101,Word counter,Pass,,v1.0.0
+102,Text summary,Pass,,v1.0.0
+103,Case converter,Pass,,v1.0.0
+104,Clean text,Pass,,v1.0.0
+105,JSON formatter,Pass,compact.json,v1.0.0
+106,QR code,Pass,code.png,v1.0.0
+107,URL codec,Pass,,v1.0.0
+108,Base64 codec,Pass,,v1.0.0
+109,Color palette,Pass,,v1.0.0
+110,Image compressor,Pass,airon.webp,v1.0.0
+111,Image resizer,Pass,airon.png,v1.0.0
+112,Image converter,Pass,airon.jpeg,v1.0.0
+113,CSV to JSON,Pass,table.json,v1.0.0
+114,JSON to CSV,Pass,table.csv,v1.0.0
+115,Translate text,Pass,,v1.0.0
+116,Text comparison,Pass,,v1.0.0
+117,Sort lines,Pass,,v1.0.0
+118,Markdown preview,Pass,preview.html,v1.0.0
+119,Timestamp converter,Pass,,v1.0.0
+120,Audio to WAV,Pass,audio.wav,v1.0.0

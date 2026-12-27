@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="application-name" content="AiRon v1.0.0">
+<title>AiRon v1.0.0 — Your AI studio, fully offline</title>
+<meta name="description" content="120 Chrome tools for writing, images, documents, study and audio. Local models included. Run AiRon from the toolbar, a side panel or the full dashboard.">
+<meta name="theme-color" content="#f7f8ff">
+<link rel="icon" href="logo.svg">
+<link rel="preload" href="display.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="ui.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script defer src="release.js"></script><script defer src="catalog.js"></script><script defer src="site.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><img width="37" height="37" src="logo.svg" alt="">AiRon</a>
+<nav><a href="#tools">Tools</a><a href="#demo">Try it</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
+<div class="right"><button id="mode" aria-label="Switch color theme"><i data-icon="Moon"></i></button><a class="btn dark" href="#install">Get AiRon <i data-icon="ArrowUpRight"></i></a></div>
+</div></header>
+<main id="top">
+<section id="hero">
+<div class="wrap hero">
+<div class="intro">
+<div class="eyebrow"><span class="dot"></span> AiRon v1.0.0 <span class="divide"></span> Chrome extension</div>
+<h1>Your AI studio.<span>Fully offline.</span></h1>
+<p>Turn a recording into notes, edit a portrait, or build a slide deck. All 120 tools run inside Chrome, even in airplane mode.</p>
+<div class="buttons"><a href="#install" class="btn primary"><i data-icon="Download"></i> Get the extension</a><a class="btn plain" href="#tools">Explore tools <i data-icon="ArrowDown"></i></a></div>
+<div class="micro"><i data-icon="ShieldCheck"></i> Local models included <span>·</span> No account or API key</div>
+</div>
+<div class="art" aria-hidden="true">
+<div class="halo"></div><div class="loop l1"></div><div class="loop l2"></div><div class="loop l3"></div>
+<div class="stage"><img class="star" src="star.png" alt=""></div>
+<div class="tag t1"><i data-icon="AudioLines"></i><span>Audio to text</span></div>
+<div class="tag t2"><i data-icon="Scissors"></i><span>Cutout</span></div>
+<div class="tag t3"><i data-icon="FileText"></i><span>PDF summary</span></div>
+<div class="tag t4"><i data-icon="WandSparkles"></i></div>
+</div>
+</div>
+</section>
+<section class="strip"><div class="wrap" id="shortcuts"></div></section>
+<section class="wrap block" id="tools">
+<div class="kicker"><i data-icon="LayoutGrid"></i> Tool library</div>
+<div class="line"><h2>Find your next tool.</h2><label class="find"><i data-icon="Search"></i><input aria-label="Search all tools" type="search" id="search" placeholder="Search 120 tools"></label></div>
+<div id="filters"></div>
+<div id="list"></div>
+<div class="listEnd"><span id="total" aria-live="polite"></span><button class="btn border" id="more">Show more <i data-icon="ChevronDown"></i></button></div>
+</section>
+<section class="tinted" id="demo"><div class="wrap split block">
+<div><div class="kicker"><i data-icon="MousePointerClick"></i> Interactive demo</div><h2>Try it in <br>this tab.</h2><p>Paste a paragraph or use the sample. These quick tools run right on this page.</p><div class="tabs" id="demos"></div></div>
+<div class="window">
+<div class="windowBar"><span class="dots"></span><b>AiRon v1.0.0 &nbsp; / &nbsp; Quick tools</b><i data-icon="LockKeyhole"></i></div>
+<div class="inside">
+<label for="entry">Your text</label><textarea id="entry" rows="5" spellcheck="false">Good ideas often start as messy notes. Clean up your draft, count the words and send a polished version to your team.
+
+Good ideas often start as messy notes.</textarea>
+<div class="demoLabel"><b id="current"></b><button id="copy"><i data-icon="Copy"></i> Copy result</button></div><pre id="answer" aria-live="polite"></pre>
+</div>
+</div>
+</div></section>
+<section id="privacy" class="wrap block">
+<div class="kicker"><i data-icon="ShieldCheck"></i> Privacy</div>
+<h2>What stays on your device?</h2>
+<div class="facts">
+<article><i data-icon="FolderOpen"></i><h3>Your files</h3><p>Open a document or photo. The extension processes it in memory and saves a result only when you download it.</p></article>
+<article><i data-icon="Brain"></i><h3>Your prompts</h3><p>SmolLM2 drafts text, Whisper transcribes English and MODNet separates portraits. The models ship in the ZIP.</p></article>
+<article><i data-icon="SlidersHorizontal"></i><h3>Your preferences</h3><p>AiRon saves favorites and theme settings locally. Recent tools store tool IDs only, and you can turn that list off.</p></article>
+</div></section>
+<section class="wrap" id="install">
+<div class="install">
+<div><div class="kicker"><i data-icon="Download"></i> Installation · v1.0.0</div><h2>Bring AiRon <br>to Chrome.</h2><p>Desktop Chrome 138 or newer. The download includes all models, so installation needs only one ZIP.</p>
+<a id="get" class="btn white" href="#steps">Installation steps <i data-icon="ArrowRight"></i></a>
+<small id="releaseNote">Use AiRon-v1.0.0-Extension.zip for this release.</small>
+</div>
+<ol id="steps"><li><b>Extract the extension ZIP</b><p>Keep the folder in a permanent location. It contains the manifest and local models.</p></li><li><b>Open Chrome Extensions</b><p>Enter <code>chrome://extensions</code> in the address bar, then switch on Developer mode.</p></li><li><b>Select Load unpacked</b><p>Choose the folder containing <code>manifest.json</code>. Pin AiRon and select Open dashboard.</p></li></ol>
+</div></section>
+<section id="faq" class="wrap block split">
+<div><div class="kicker"><i data-icon="CircleHelp"></i> FAQ</div><h2>Good to know.</h2></div>
+<div>
+<details open><summary>Can I use it without Wi-Fi?</summary><p>Yes. After extraction, the extension reads local files and the bundled models. For a web page, start with content already visible in your browser. YouTube tools use copied captions, saved subtitle files or an open transcript.</p></details>
+<details><summary>Which languages are supported?</summary><p>Speech recognition, narration and OCR are designed for English. The two local translation models translate English to Hindi or Spanish. Text utilities work with many writing systems.</p></details>
+<details><summary>How capable is the AI?</summary><p>The compact local model is best for short English prompts and first drafts. Check facts, calculations and generated code. The image generators draw procedural designs and the writing signal tools measure patterns without determining authorship.</p></details>
+<details><summary>How do I reach the full dashboard?</summary><p>Pin AiRon, click its toolbar icon and choose Open dashboard. Use Ctrl + Shift + Y on Windows or Command + Shift + Y on Mac for the side panel.</p></details>
+<details><summary>What happens when I update?</summary><p>Replace the files in your unpacked folder with the new release, then choose Reload on the extension card in Chrome. Keep the folder path the same to retain local preferences.</p></details>
+</div>
+</section>
+</main>
+<footer><div class="wrap bar"><a href="#top" class="logo"><img src="logo.svg" alt="" width="32" height="32">AiRon</a><span>Offline Studio · v1.0.0</span><a href="#privacy">Privacy</a><a id="repo" href="#install">Install</a><a href="#top" class="back">Back to top <i data-icon="ArrowUp"></i></a></div></footer>
+<dialog id="details"><button class="close" aria-label="Close details"><i data-icon="X"></i></button><div id="detail"></div></dialog>
+</body></html>
