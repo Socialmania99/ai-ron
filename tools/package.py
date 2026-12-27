@@ -4,6 +4,9 @@ import hashlib
 import json
 from zipfile import ZipFile, ZIP_DEFLATED
 
+from restore_assets import check_assets
+check_assets()
+
 root = Path(__file__).resolve().parents[1]
 runtime = root / 'extension'
 manifest = json.loads((runtime / 'manifest.json').read_text())
