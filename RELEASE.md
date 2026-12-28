@@ -20,6 +20,6 @@ Cloud-branded assistants are replaced by local workflows. Caption tools use visi
 
 ## Release asset
 
-`AiRon-v1.0.0-Extension.zip` · 320,044,852 bytes
+[AiRon-v1.0.0.zip](https://github.com/Socialmania99/ai-ron/releases/download/v1.0.0/AiRon-v1.0.0.zip) · 320,044,852 bytes
 
 SHA-256 `703a15463c4beb9dc88bd3d28f565bdc75bf740f40024e88f56a1dfdfa04b4b8`

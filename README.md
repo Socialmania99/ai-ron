@@ -4,7 +4,7 @@ AiRon v1.0.0 is a Manifest V3 extension for desktop Chrome 138 and later. The 12
 
 ## Download and install
 
-Get **AiRon-v1.0.0-Extension.zip** from **Releases → v1.0.0 → Assets**. This is the complete offline build. GitHub’s automatic source archives can omit the bundled models and libraries. The website and extension code are included here for development.
+[Download **AiRon-v1.0.0.zip**](https://github.com/Socialmania99/ai-ron/releases/download/v1.0.0/AiRon-v1.0.0.zip) from **Releases → v1.0.0 → Assets**. This is the complete offline build. GitHub’s automatic source archives can omit the bundled models and libraries. The website and extension code are included here for development.
 
 [Release notes](RELEASE.md) · [Privacy](PRIVACY.md) · [Test results](tests/qa-summary.csv)
 
@@ -55,7 +55,7 @@ The [QA report](QA.html) maps all 100 original entries to the current tools and 
 ## Publish with a browser
 
 1. Extract the small Browser-Upload ZIP on your computer. Open the extracted folder and select its contents, including `docs/`, `extension/`, `tests/`, `tools/` and the root files. Drag that selection into **Add file → Upload files** at the repository root, then commit. Check that `docs/index.html` and `README.md` are in place. Keep ZIP files and the outer folder off the upload screen.
-2. Open **Releases → Draft a new release** or edit the existing release for **v1.0.0**. Attach the complete **AiRon-v1.0.0-Extension.zip** as one intact release asset. Publish the release. The website uses this exact tag and filename.
+2. Open **Releases → Draft a new release** or edit the existing release for **v1.0.0**. Attach the complete **AiRon-v1.0.0.zip** as one intact release asset. Publish the release. The website uses this exact tag and filename.
 3. Under **Settings → Pages**, select **Deploy from a branch**, your published branch, and **/docs**. Save. For a custom domain set `window.aironProject` in `docs/release.js` to your actual `owner/repository` before publishing. Project sites on github.io detect the repository automatically.
 4. Check the site download. The extension ZIP has 320,044,852 bytes. Its SHA-256 is in [RELEASE.md](RELEASE.md). Once installed, the extension uses local files only.
 
@@ -66,16 +66,16 @@ The complete extension download already includes all 85 model and vendor files. 
 Users installing the release can skip this section. For local development, use Python 3.10 or newer and the original release ZIP. Place the ZIP in the parent directory of the checkout, open a terminal at the repository root, then run
 
 ```sh
-python tools/restore_assets.py ../AiRon-v1.0.0-Extension.zip
+python tools/restore_assets.py ../AiRon-v1.0.0.zip
 python tools/restore_assets.py --check
-python tests/check_release.py ../AiRon-v1.0.0-Extension.zip
+python tests/check_release.py ../AiRon-v1.0.0.zip
 ```
 
 The first command verifies the original ZIP and fills in missing files under `extension/models/` and `extension/vendor/`. It uses no network and leaves existing files untouched. The second checks the 85 asset hashes and the third compares an unmodified checkout with the official release. To restore by hand, copy those two folders out of the release into `extension/`. You can then load `extension/` unpacked or run the tests. With the optional asset batches fully committed, you can proceed directly to verification.
 
 ## Rebuild and test
 
-Run `python tests/check_release.py` to check the version across the extension, release notes, QA report and GitHub Pages site. To verify the original release ZIP against this checkout and its recorded SHA-256, append the path to `AiRon-v1.0.0-Extension.zip`. Rebuilt ZIPs may have different timestamps and checksums.
+Run `python tests/check_release.py` to check the version across the extension, release notes, QA report and GitHub Pages site. To verify the original release ZIP against this checkout and its recorded SHA-256, append the path to `AiRon-v1.0.0.zip`. The local packaging script uses `AiRon-v1.0.0-Extension.zip`; the published release asset is named `AiRon-v1.0.0.zip`. Rebuilt ZIPs may have different timestamps and checksums.
 
 To repackage an assembled checkout, run `python tools/package.py` with Python 3.10 or later. This developer command only builds a ZIP. No Python components ship in the extension.
 

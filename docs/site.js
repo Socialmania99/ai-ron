@@ -253,10 +253,10 @@ if (!repo && owner)
 if (/^[\w.-]+\/[\w.-]+$/.test(repo || "")) {
   const home = "https://github.com/" + repo;
   $("#get").href =
-    home + "/releases/download/v1.0.0/AiRon-v1.0.0-Extension.zip";
+    home + "/releases/download/v1.0.0/AiRon-v1.0.0.zip";
   $("#get").innerHTML = icon("Download") + " Download v1.0.0 ZIP";
   $("#releaseNote").innerHTML =
-    '<a href="' + home + '/releases/tag/v1.0.0">View v1.0.0 on GitHub ↗</a>';
+    'AiRon-v1.0.0.zip · 305 MiB · <a href="' + home + '/releases/tag/v1.0.0">View v1.0.0 on GitHub ↗</a>';
   $("#repo").href = home;
   $("#repo").textContent = "GitHub";
 }
